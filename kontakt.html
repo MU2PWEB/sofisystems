@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | SOFI-Systems - Fotovoltaika a Elektroinstalace</title>
+    
+    <!-- Meta tagy pro SEO -->
+    <meta name="description" content="Kontaktujte SOFI-Systems pro fotovoltaiku a elektroinstalace. Telefon 602 702 417, email info@sofi-systems.cz. Jihomoravský a Olomoucký kraj.">
+    <meta name="keywords" content="kontakt, fotovoltaika, elektroinstalace, Brno, Olomouc, SOFI Systems, telefon, email">
+    <meta name="author" content="SOFI-Systems s.r.o.">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Cookie Bar -->
+    <div id="cookieBar" class="cookie-bar">
+        <div class="container">
+            <div class="cookie-content">
+                <p>Používáme cookies pro lepší zážitek. Jsme v průměru o <strong>23 500 Kč levnější</strong> než konkurence.</p>
+                <button onclick="hideCookieBar()" class="cookie-btn">Skrýt</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigace -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="images/sofi-logo.png" alt="SOFI Systems" class="logo-img">
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Domů</a></li>
+                    <li><a href="sluzby.html" class="nav-link">Služby</a></li>
+                    <li><a href="index.html#proc-my" class="nav-link">Proč my?</a></li>
+                    <li><a href="kontakt.html" class="nav-link active">Kontakt</a></li>
+                </ul>
+                
+                <a href="tel:+420602702417" class="cta-button desktop-only">📞 602 702 417</a>
+                
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero sekce kontakt -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Kontaktujte nás</h1>
+                <p class="lead">Rádi zodpovíme vaše otázky a připravíme nezávaznou nabídku</p>
+                
+                <div class="contact-highlights">
+                    <div class="highlight">
+                        <span class="icon">📞</span>
+                        <span class="text">Odpovídáme do 24 hodin</span>
+                    </div>
+                    <div class="highlight">
+                        <span class="icon">🚗</span>
+                        <span class="text">Bezplatný výjezd na míru</span>
+                    </div>
+                    <div class="highlight">
+                        <span class="icon">💰</span>
+                        <span class="text">Nezávazná kalkulace zdarma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hlavní kontaktní sekce -->
+    <section class="main-contact">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Kontaktní informace -->
+                <div class="contact-info-section">
+                    <h2>Spojte se s námi</h2>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method primary">
+                            <div class="method-icon">📞</div>
+                            <div class="method-content">
+                                <h3>Zavolejte nám</h3>
+                                <a href="tel:+420602702417" class="contact-phone">602 702 417</a>
+                                <p>Po-Pá: 7:00 - 18:00<br>So: 8:00 - 12:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div class="method-content">
+                                <h3>Napište nám</h3>
+                                <a href="mailto:info@sofi-systems.cz">info@sofi-systems.cz</a>
+                                <p>Odpovídáme do 4 hodin</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">📍</div>
+                            <div class="method-content">
+                                <h3>Naše působnost</h3>
+                                <p><strong>Hlavní oblasti:</strong><br>
+                                Jihomoravský kraj<br>
+                                Olomoucký kraj</p>
+                                <p class="note">FVE realizujeme i ve Zlínském kraji a na Vysočině</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Firma info -->
+                    <div class="company-details">
+                        <h3>Informace o firmě</h3>
+                        <div class="company-grid">
+                            <div class="company-item">
+                                <strong>Název:</strong>
+                                <span>SOFI-Systems s.r.o.</span>
+                            </div>
+                            <div class="company-item">
+                                <strong>IČ:</strong>
+                                <span>12345678</span>
+                            </div>
+                            <div class="company-item">
+                                <strong>DIČ:</strong>
+                                <span>CZ12345678</span>
+                            </div>
+                            <div class="company-item">
+                                <strong>Založeno:</strong>
+                                <span>2012</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Kontaktní formulář -->
+                <div class="contact-form-section">
+                    <h3>Napište nám zprávu</h3>
+                    <p>Vyplňte formulář a my se vám ozveme do 24 hodin s nezávaznou nabídkou.</p>
+                    
+                    <!-- Zpráva o stavu formuláře -->
+                    <div id="formMessage" class="form-message" style="display: none;"></div>
+                    
+                    <form id="contactForm" class="enhanced-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Jméno *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Příjmení *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <span class="error-message"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Telefon *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+420 XXX XXX XXX" required>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Předmět dotazu</label>
+                            <select id="subject" name="subject">
+                                <option value="">Vyberte předmět...</option>
+                                <option value="fve">Fotovoltaika na klíč</option>
+                                <option value="elektro">Elektroinstalace</option>
+                                <option value="servis">Servis a opravy FVE</option>
+                                <option value="hromosvod">Hromosvody</option>
+                                <option value="baterie">Bateriové úložiště</option>
+                                <option value="wallbox">Wallboxy</option>
+                                <option value="jine">Jiné</option>
+                            </select>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="source">Kde jste se o nás dozvěděli? *</label>
+                            <select id="source" name="source" required>
+                                <option value="">Vyberte možnost...</option>
+                                <option value="socialni-site">Sociální sítě</option>
+                                <option value="doporuceni">Doporučení</option>
+                                <option value="ai">AI (ChatGPT, Claude...)</option>
+                                <option value="google">Google</option>
+                                <option value="seznam">Seznam</option>
+                                <option value="jinde">Jinde</option>
+                            </select>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Vaše zpráva *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Popište váš projekt, položte otázku nebo nám napište, s čím vám můžeme pomoci..." required></textarea>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="gdpr" name="gdpr" required>
+                                <span class="checkmark"></span>
+                                Souhlasím se zpracováním osobních údajů podle <a href="#gdpr" target="_blank">GDPR</a> *
+                            </label>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <span class="btn-text">Odeslat zprávu</span>
+                            <span class="btn-loading" style="display: none;">
+                                <div class="spinner"></div>
+                                Odesílám...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ sekce -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Často kladené otázky</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Jak dlouho trvá realizace FVE?</h3>
+                    <p>Standardní realizace FVE trvá 4-8 týdnů od podpisu smlouvy. Zahrnuje vyřízení dotace, projektu a samotnou instalaci.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Kolik stojí fotovoltaika?</h3>
+                    <p>Cena FVE závisí na velikosti systému. Po dotaci od 133 588 Kč. Připravíme vám nezávaznou kalkulaci zdarma.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Vyřizujete dotace?</h3>
+                    <p>Ano, dotace NZÚ vyřizujeme kompletně za vás. Nemusíte se starat o žádné úřední záležitosti.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Jaká je záruka na systém?</h3>
+                    <p>Poskytujeme 10letou záruku na celý systém včetně práce. Panely mají výrobní záruku 25 let.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Platí se záloha?</h3>
+                    <p>Ne, nevyžadujeme žádné zálohy. Platíte až po dokončení a předání funkčního systému.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Kde realizujete projekty?</h3>
+                    <p>Hlavně v Jihomoravském a Olomouckém kraji. FVE realizujeme i ve Zlínském kraji a na Vysočině.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA sekce -->
+    <section class="contact-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Připraveni začít?</h2>
+                <p>Kontaktujte nás ještě dnes a získejte nezávaznou nabídku do 24 hodin</p>
+                
+                <div class="cta-buttons">
+                    <a href="tel:+420602702417" class="btn btn-primary">📞 Zavolat hned</a>
+                    <a href="#contactForm" class="btn btn-secondary">✉️ Napsat zprávu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <h3>SOFI-Systems s.r.o.</h3>
+                    <p>Fotovoltaika a elektroinstalace s osobním přístupem</p>
+                    <p>📞 602 702 417 | 📧 info@sofi-systems.cz</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="index.html">Domů</a>
+                    <a href="sluzby.html">Služby</a>
+                    <a href="kontakt.html">Kontakt</a>
+                </div>
+                
+                <div class="footer-info">
+                    <p>IČ: 12345678 | DIČ: CZ12345678</p>
+                    <p>© 2025 SOFI-Systems. Všechna práva vyhrazena.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+    <!-- Styly specifické pro kontaktní stránku -->
+    <style>
+        /* === KONTAKTNÍ STRÁNKA STYLY === */
+        
+        .contact-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e8f5e8 100%);
+            text-align: center;
+        }
+        
+        .contact-hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 20px;
+        }
+        
+        .contact-hero .lead {
+            font-size: 20px;
+            color: var(--gray);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .contact-highlights {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-highlights .highlight {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+            color: var(--dark);
+        }
+        
+        .contact-highlights .icon {
+            font-size: 24px;
+        }
+        
+        /* Hlavní kontakt */
+        .main-contact {
+            padding: 100px 0;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: start;
+        }
+        
+        .contact-info-section h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 40px;
+        }
+        
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .contact-method {
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+            background: var(--light-gray);
+            border-radius: 16px;
+            transition: var(--transition);
+        }
+        
+        .contact-method:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-method.primary {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: var(--white);
+        }
+        
+        .method-icon {
+            font-size: 32px;
+            flex-shrink: 0;
+        }
+        
+        .method-content h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .contact-phone {
+            font-size: 24px;
+            font-weight: 700;
+            color: inherit;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .contact-phone:hover {
+            opacity: 0.8;
+        }
+        
+        .method-content p {
+            margin: 0;
+            opacity: 0.9;
+        }
+        
+        .method-content .note {
+            font-size: 14px;
+            font-style: italic;
+            margin-top: 5px;
+        }
+        
+        /* Firma info */
+        .company-details {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .company-details h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 20px;
+        }
+        
+        .company-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        
+        .company-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        
+        .company-item:last-child {
+            border-bottom: none;
+        }
+        
+        .company-item strong {
+            color: var(--dark);
+        }
+        
+        .company-item span {
+            color: var(--gray);
+        }
+        
+        /* Formulář sekce */
+        .contact-form-section h3 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+        
+        .contact-form-section p {
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+        
+        /* FAQ sekce */
+        .faq-section {
+            padding: 80px 0;
+            background: var(--light-gray);
+        }
+        
+        .faq-section h2 {
+            text-align: center;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 50px;
+        }
+        
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+        
+        .faq-item {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .faq-item:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        
+        .faq-item h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+        
+        .faq-item p {
+            color: var(--gray);
+            line-height: 1.6;
+            margin: 0;
+        }
+        
+        /* CTA sekce */
+        .contact-cta {
+            padding: 80px 0;
+            background: var(--white);
+        }
+        
+        .contact-cta .cta-content {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .contact-cta h2 {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+        
+        .contact-cta p {
+            font-size: 18px;
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .contact-grid {
+                gap: 50px;
+            }
+            
+            .company-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .contact-hero h1 {
+                font-size: 36px;
+            }
+            
+            .contact-highlights {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .faq-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .cta-buttons .btn {
+                width: 100%;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .contact-hero {
+                padding: 120px 0 60px;
+            }
+            
+            .contact-method {
+                padding: 20px;
+            }
+            
+            .method-icon {
+                font-size: 24px;
+            }
+            
+            .contact-phone {
+                font-size: 20px;
+            }
+            
+            .company-details {
+                padding: 20px;
+            }
+        }
+        
+        /* Aktivní navigační odkaz */
+        .nav-link.active {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+    </style>
+</body>
+</html>

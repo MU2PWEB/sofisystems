@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reference | SOFI-Systems - Realizované projekty fotovoltaiky</title>
+    
+    <!-- Meta tagy pro SEO -->
+    <meta name="description" content="Reference SOFI-Systems: 7000+ realizovaných FVE, 15000+ elektroinstalací. Podívejte se na naše úspěšné projekty fotovoltaiky v Jihomoravském a Olomouckém kraji.">
+    <meta name="keywords" content="reference fotovoltaika, realizované FVE, projekty elektroinstalace, Brno, Olomouc, SOFI Systems">
+    <meta name="author" content="SOFI-Systems s.r.o.">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Cookie Bar -->
+    <div id="cookieBar" class="cookie-bar">
+        <div class="container">
+            <div class="cookie-content">
+                <p>Používáme cookies pro lepší zážitek. Jsme v průměru o <strong>23 500 Kč levnější</strong> než konkurence.</p>
+                <button onclick="hideCookieBar()" class="cookie-btn">Skrýt</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigace -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="images/sofi-logo.png" alt="SOFI Systems" class="logo-img">
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Domů</a></li>
+                    <li><a href="sluzby.html" class="nav-link">Služby</a></li>
+                    <li><a href="reference.html" class="nav-link active">Reference</a></li>
+                    <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+                </ul>
+                
+                <a href="tel:+420602702417" class="cta-button desktop-only">📞 602 702 417</a>
+                
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero sekce reference -->
+    <section class="references-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Naše reference</h1>
+                <p class="lead">Podívejte se na úspěšně realizované projekty a spokojené zákazníky</p>
+                
+                <div class="references-stats">
+                    <div class="stat">
+                        <span class="number" data-target="7000">0+</span>
+                        <span class="label">FVE systémů</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number" data-target="15000">0+</span>
+                        <span class="label">Elektroinstalací</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number" data-target="98">0%</span>
+                        <span class="label">Spokojených zákazníků</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number" data-target="12">0+</span>
+                        <span class="label">Let zkušeností</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filtry projektů -->
+    <section class="project-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Všechny projekty</button>
+                <button class="filter-btn" data-filter="fve">Fotovoltaika</button>
+                <button class="filter-btn" data-filter="elektro">Elektroinstalace</button>
+                <button class="filter-btn" data-filter="servis">Servis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie projektů -->
+    <section class="projects-gallery">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- FVE projekty -->
+                <div class="project-card" data-category="fve">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=400&fit=crop" alt="FVE na rodinném domě">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>FVE 8,5 kWp - Brno</h3>
+                                <p>Rodinný dům, 24 panelů</p>
+                                <button class="btn btn-secondary view-project" data-project="1">Zobrazit detail</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">Fotovoltaika</span>
+                        <h3>FVE na rodinném domě - Brno</h3>
+                        <p>Výkon: 8,5 kWp • Rok: 2024</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="elektro">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1565636225852-3b0e72abc160?w=500&h=400&fit=crop" alt="Elektroinstalace novostavby">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Elektroinstalace - Olomouc</h3>
+                                <p>Novostavba rodinného domu</p>
+                                <button class="btn btn-secondary view-project" data-project="2">Zobrazit detail</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type elektro">Elektroinstalace</span>
+                        <h3>Novostavba RD - Olomouc</h3>
+                        <p>Kompletní elektro • Rok: 2024</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="fve">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=500&h=400&fit=crop" alt="Velká FVE instalace">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>FVE 15 kWp - Vyškov</h3>
+                                <p>Zemědělský objekt</p>
+                                <button class="btn btn-secondary view-project" data-project="3">Zobrazit detail</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">Fotovoltaika</span>
+                        <h3>FVE na zemědělském objektu</h3>
+                        <p>Výkon: 15 kWp • Rok: 2023</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="servis">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1589990768172-61c1095bac40?w=500&h=400&fit=crop" alt="Servis FVE">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Převzetí FVE - Blansko</h3>
+                                <p>Záchrana nefunkční FVE</p>
+                                <button class="btn btn-secondary view-project" data-project="4">Zobrazit detail</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type servis">Servis</span>
+                        <h3>Převzetí a oprava FVE</h3>
+                        <p>Záchranná akce • Rok: 2024</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="fve">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=500&h=400&fit=crop" alt="FVE s baterií">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>FVE + baterie - Prostějov</h3>
+                                <p>Hybridní systém s úložištěm</p>
+                                <button class="btn btn-secondary view-project" data-project="5">Zobrazit detail</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">Fotovoltaika</span>
+                        <h3>FVE s bateriemi</h3>
+                        <p>Výkon: 6,5 kWp + 10 kWh • Rok: 2024</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="elektro">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1580571338965-f5ac8165c924?w=500&h=400&fit=crop" alt="Smart home instalace">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Smart Home - Brno</h3>
+                                <p>Inteligentní řízení domácnosti</p>
+                                <button class="btn btn-secondary view-project" data-project="6">Zobrazit detail</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type elektro">Elektroinstalace</span>
+                        <h3>Chytrá domácnost</h3>
+                        <p>Kompletní automatizace • Rok: 2023</p>
+                    </div>
+                </div>
+
+                <!-- Přidat další projekty... -->
+                <div class="project-card" data-category="fve">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?w=500&h=400&fit=crop" alt="FVE na firmě">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>FVE 25 kWp - Znojmo</h3>
+                                <p>Výrobní hala</p>
+                                <button class="btn btn-secondary view-project" data-project="7">Zobrazit detail</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">Fotovoltaika</span>
+                        <h3>FVE na výrobní hale</h3>
+                        <p>Výkon: 25 kWp • Rok: 2023</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="servis">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=500&h=400&fit=crop" alt="Revize FVE">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Revize FVE - Hodonín</h3>
+                                <p>Periodická kontrola systému</p>
+                                <button class="btn btn-secondary view-project" data-project="8">Zobrazit detail</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type servis">Servis</span>
+                        <h3>Revize a údržba FVE</h3>
+                        <p>Preventivní servis • Rok: 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Co říkají naši zákazníci</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Vynikající přístup, rychlá realizace a perfektní komunikace. FVE funguje bez problémů už rok a výroba předčila očekávání."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JV</div>
+                        <div class="author-info">
+                            <strong>Jan Veselý</strong>
+                            <span>Brno, FVE 8,5 kWp</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Profesionální tým, dokončili projekt přesně v termínu. Oceňuji především vyřízení všech formalit včetně dotace."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MN</div>
+                        <div class="author-info">
+                            <strong>Marie Nováková</strong>
+                            <span>Olomouc, FVE 6 kWp</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Po zkrachování předchozí firmy nás SOFI zachránila. Převzali projekt a dotáhli do úspěšného konce."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PK</div>
+                        <div class="author-info">
+                            <strong>Petr Kopecký</strong>
+                            <span>Blansko, převzetí FVE</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA sekce -->
+    <section class="references-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Chcete být mezi našimi spokojnými zákazníky?</h2>
+                <p>Připojte se k tisícům spokojených majitelů FVE a získejte nezávaznou nabídku</p>
+                
+                <div class="cta-buttons">
+                    <a href="kontakt.html" class="btn btn-primary">Chci nezávaznou nabídku</a>
+                    <a href="tel:+420602702417" class="btn btn-secondary">📞 602 702 417</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <h3>SOFI-Systems s.r.o.</h3>
+                    <p>Fotovoltaika a elektroinstalace s osobním přístupem</p>
+                    <p>📞 602 702 417 | 📧 info@sofi-systems.cz</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="index.html">Domů</a>
+                    <a href="sluzby.html">Služby</a>
+                    <a href="reference.html">Reference</a>
+                    <a href="kontakt.html">Kontakt</a>
+                </div>
+                
+                <div class="footer-info">
+                    <p>IČ: 12345678 | DIČ: CZ12345678</p>
+                    <p>© 2025 SOFI-Systems. Všechna práva vyhrazena.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal pro detail projektu -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modalContent">
+                <!-- Obsah se vloží dynamicky -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+    <!-- Styly specifické pro stránku referencí -->
+    <style>
+        /* === REFERENCE STRÁNKA STYLY === */
+        
+        .references-hero {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e8f5e8 100%);
+            text-align: center;
+        }
+        
+        .references-hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 20px;
+        }
+        
+        .references-hero .lead {
+            font-size: 20px;
+            color: var(--gray);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .references-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .references-stats .stat {
+            text-align: center;
+        }
+        
+        .references-stats .number {
+            display: block;
+            font-size: 42px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+        
+        .references-stats .label {
+            color: var(--gray);
+            font-size: 16px;
+            font-weight: 500;
+        }
+        
+        /* Filtry */
+        .project-filters {
+            padding: 60px 0 40px;
+            background: var(--white);
+        }
+        
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: 12px 30px;
+            border: 2px solid var(--primary-color);
+            background: transparent;
+            color: var(--primary-color);
+            border-radius: 30px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: var(--white);
+        }
+        
+        /* Galerie projektů */
+        .projects-gallery {
+            padding: 40px 0 100px;
+            background: var(--white);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+        }
+        
+        .project-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            opacity: 1;
+            transform: scale(1);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .project-card.hidden {
+            opacity: 0;
+            transform: scale(0.8);
+            pointer-events: none;
+        }
+        
+        .project-image {
+            position: relative;
+            height: 300px;
+            overflow: hidden;
+        }
+        
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .project-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+        
+        .project-card:hover .project-image img {
+            transform: scale(1.1);
+        }
+        
+        .project-details {
+            text-align: center;
+            color: var(--white);
+        }
+        
+        .project-details h3 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .project-details p {
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        
+        .project-info {
+            padding: 25px;
+        }
+        
+        .project-type {
+            display: inline-block;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 15px;
+            background: var(--primary-color);
+            color: var(--white);
+        }
+        
+        .project-type.elektro {
+            background: #059669;
+        }
+        
+        .project-type.servis {
+            background: #ea580c;
+        }
+        
+        .project-info h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 8px;
+        }
+        
+        .project-info p {
+            color: var(--gray);
+            margin: 0;
+            font-size: 14px;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 100px 0;
+            background: var(--light-gray);
+        }
+        
+        .testimonials h2 {
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 60px;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+        
+        .testimonial-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+        
+        .testimonial-content p {
+            color: var(--gray);
+            line-height: 1.6;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 18px;
+        }
+        
+        .author-info strong {
+            display: block;
+            color: var(--dark);
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+        
+        .author-info span {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        
+        .testimonial-rating {
+            text-align: right;
+            font-size: 18px;
+        }
+        
+        /* CTA sekce */
+        .references-cta {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .references-cta .cta-content {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .references-cta h2 {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 20px;
+        }
+        
+        .references-cta p {
+            font-size: 18px;
+            color: var(--gray);
+            margin-bottom: 40px;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 10000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .modal-content {
+            background-color: var(--white);
+            margin: 5% auto;
+            padding: 40px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+            animation: slideIn 0.3s ease;
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            color: var(--gray);
+            transition: var(--transition);
+        }
+        
+        .modal-close:hover {
+            color: var(--dark);
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .references-hero h1 {
+                font-size: 36px;
+            }
+            
+            .references-stats {
+                gap: 40px;
+            }
+            
+            .references-stats .number {
+                font-size: 32px;
+            }
+            
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .cta-buttons .btn {
+                width: 100%;
+            }
+            
+            .modal-content {
+                width: 95%;
+                margin: 10% auto;
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .references-hero {
+                padding: 120px 0 60px;
+            }
+            
+            .filter-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .filter-btn {
+                width: 200px;
+            }
+            
+            .project-details h3 {
+                font-size: 20px;
+            }
+        }
+        
+        /* Aktivní navigační odkaz */
+        .nav-link.active {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+    </style>
+
+    <!-- JavaScript pro filtry a modal -->
+    <script>
+        // Inicializace filtru projektů
+        document.addEventListener('DOMContentLoaded', function() {
+            initProjectFilters();
+            initProjectModals();
+        });
+        
+        function initProjectFilters() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Aktivní button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filtrování projektů
+                    projectCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        
+                        if (filter === 'all' || category === filter) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        }
+        
+        function initProjectModals() {
+            const modal = document.getElementById('projectModal');
+            const closeBtn = document.querySelector('.modal-close');
+            const viewButtons = document.querySelectorAll('.view-project');
+            
+            // Projekt data
+            const projectData = {
+                1: {
+                    title: 'FVE 8,5 kWp - Brno',
+                    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop',
+                    details: `
+                        <h2>FVE na rodinném domě - Brno</h2>
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=400&fit=crop" style="width: 100%; border-radius: 10px; margin: 20px 0;">
+                        <h3>Parametry projektu:</h3>
+                        <ul>
+                            <li><strong>Výkon:</strong> 8,5 kWp</li>
+                            <li><strong>Počet panelů:</strong> 24 ks</li>
+                            <li><strong>Typ panelů:</strong> Monokrystalické 355 Wp</li>
+                            <li><strong>Střídač:</strong> Huawei SUN2000-8KTL</li>
+                            <li><strong>Roční výroba:</strong> cca 8 500 kWh</li>
+                            <li><strong>Úspora za rok:</strong> cca 45 000 Kč</li>
+                            <li><strong>Doba realizace:</strong> 6 týdnů</li>
+                        </ul>
+                        <h3>Hodnocení zákazníka:</h3>
+                        <p><em>"Vynikající přístup celého týmu. Projekt proběhl bez problémů, vše v termínu. FVE funguje perfektně už rok."</em></p>
+                        <p><strong>Jan Veselý, majitel domu</strong></p>
+                    `
+                },
+                2: {
+                    title: 'Elektroinstalace - Olomouc',
+                    details: `
+                        <h2>Elektroinstalace novostavby - Olomouc</h2>
+                        <img src="https://images.unsplash.com/photo-1565636225852-3b0e72abc160?w=800&h=400&fit=crop" style="width: 100%; border-radius: 10px; margin: 20px 0;">
+                        <h3>Rozsah prací:</h3>
+                        <ul>
+                            <li><strong>Hlavní rozvaděč:</strong> ABB System pro M</li>
+                            <li><strong>Osvětlení:</strong> Kompletní LED osvětlení</li>
+                            <li><strong>Zásuvky:</strong> 45 zásuvkových obvodů</li>
+                            <li><strong>Smart Home:</strong> KNX systém</li>
+                            <li><strong>Zabezpečení:</strong> EZS + kamerový systém</li>
+                            <li><strong>Revize:</strong> Závěrečná revize v ceně</li>
+                        </ul>
+                        <p>Kompletní elektroinstalace rodinného domu včetně chytré domácnosti a zabezpečovacího systému.</p>
+                    `
+                }
+                // Přidat další projekty...
+            };
+            
+            viewButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const projectId = this.getAttribute('data-project');
+                    const project = projectData[projectId];
+                    
+                    if (project) {
+                        document.getElementById('modalContent').innerHTML = project.details;
+                        modal.style.display = 'block';
+                        document.body.style.overflow = 'hidden';
+                    }
+                });
+            });
+            
+            closeBtn.addEventListener('click', function() {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+            
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

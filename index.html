@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOFI-Systems | Fotovoltaika a Elektroinstalace</title>
+    
+    <!-- Meta tagy pro SEO -->
+    <meta name="description" content="Fotovoltaika na klíč bez záloh. Elektroinstalace novostaveb. Servis FVE. 12+ let zkušeností, osobní přístup. Jihomoravský a Olomoucký kraj.">
+    <meta name="keywords" content="fotovoltaika, elektroinstalace, FVE na klíč, solární panely, servis fotovoltaiky, hromosvody, Brno, Olomouc">
+    <meta name="author" content="SOFI-Systems s.r.o.">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- ================= COOKIE BAR SEKCE ================= -->
+    <div id="cookieBar" class="cookie-bar">
+        <div class="container">
+            <div class="cookie-content">
+                <p>Používáme cookies pro lepší zážitek. Jsme v průměru o <strong>23 500 Kč levnější</strong> než konkurence.</p>
+                <button onclick="hideCookieBar()" class="cookie-btn">Skrýt</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= SPECIÁLNÍ AKCE VYSKAKOVACÍ OKNO ================= -->
+    <div id="specialAlert" class="special-alert">
+        <div class="special-alert-content">
+            <div class="alert-text">
+                <span class="alert-icon">⚠️</span>
+                <div class="alert-message">
+                    <strong>Problémy s FVE?</strong> Máte FVE, která nevyrábí očekávaný výkon? Firma vám neodpovídá? 
+                    <strong>Převezmeme vaši FVE a dotáhneme ji do funkčního stavu!</strong>
+                </div>
+            </div>
+            <div class="alert-actions">
+                <a href="tel:+420602702417" class="alert-btn">📞 Zavolat hned</a>
+                <a href="#kontakt" class="alert-btn secondary">Napsat zprávu</a>
+                <button class="alert-close" onclick="closeSpecialAlert()" aria-label="Zavřít upozornění">&times;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= NAVIGACE SEKCE ================= -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="images/sofi-logo.png" alt="SOFI Systems" class="logo-img">
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Domů</a></li>
+                    <li><a href="sluzby.html" class="nav-link">Služby</a></li>
+                    <li><a href="#proc-my" class="nav-link">Proč my?</a></li>
+                    <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                </ul>
+                
+                <a href="tel:+420602702417" class="cta-button desktop-only">📞 602 702 417</a>
+                
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SEKCE ================= -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content fade-in-up">
+                    <div class="hero-badge">✓ Žádné zálohy předem ✓ Osobní přístup</div>
+                    
+                    <div class="hero-subtitle">Profesionálové na</div>
+                    <h1>
+                        <div class="rotating-text-container">
+                            <!-- Texty se vygenerují JavaScriptem -->
+                        </div>
+                        <br>
+                        <span class="highlight">od 133 588 Kč</span>
+                    </h1>
+                    
+                    <p>Kompletní realizace včetně vyřízení dotací a připojení k síti. 
+                    Převezmeme i FVE po zkrachovalých firmách.</p>
+                    
+                    <div class="hero-benefits">
+                        <div class="benefit">
+                            <span class="icon">✓</span>
+                            <span>Dotace až 200 000 Kč vyřídíme za vás</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="icon">✓</span>
+                            <span>Žádná záloha - platíte až po realizaci</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="icon">✓</span>
+                            <span>Záruka 10 let na systém</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <a href="#rychla-kalkulace" class="btn btn-primary">Chci nezávaznou kalkulaci</a>
+                        <a href="tel:+420602702417" class="btn btn-secondary">📞 602 702 417</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image fade-in-right">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop" alt="Fotovoltaická instalace" loading="eager">
+                    <div class="floating-card">
+                        <strong>7 000+</strong>
+                        <p>realizovaných FVE</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SLUŽBY PREVIEW SEKCE ================= -->
+    <section id="sluzby-preview" class="services-preview">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Naše hlavní služby</h2>
+            
+            <div class="services-grid">
+                <!-- FVE na klíč + servis -->
+                <div class="service-card fade-in-up" data-delay="100">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&h=200&fit=crop" alt="Fotovoltaické panely" loading="lazy">
+                        <div class="service-overlay">
+                            ☀️
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>FVE na klíč + dlouhodobý servis</h3>
+                        <p>Kompletní dodávka včetně projektu, dotací, připojení k distribuci a dlouhodobého servisu s revizemi</p>
+                        <ul class="service-features">
+                            <li>Vyřízení dotace NZÚ až 200 000 Kč</li>
+                            <li>Komunikace s ČEZ/E.ON</li>
+                            <li>Připojení k síti</li>
+                            <li>Pravidelný servis a revize</li>
+                            <li>Záruka 10 let na systém</li>
+                        </ul>
+                        <a href="sluzby.html#fve" class="service-link">Více informací</a>
+                    </div>
+                </div>
+                
+                <!-- Hromosvody -->
+                <div class="service-card fade-in-up" data-delay="200">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=600&h=200&fit=crop" alt="Hromosvod instalace" loading="lazy">
+                        <div class="service-overlay">
+                            🌩️
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Hromosvody a přepěťové ochrany</h3>
+                        <p>Ochrana budov před bleskem. Projektování, instalace a revize hromosvodů podle ČSN</p>
+                        <ul class="service-features">
+                            <li>Projektová dokumentace</li>
+                            <li>Instalace podle ČSN</li>
+                            <li>Revize a údržba</li>
+                            <li>Přepěťové ochrany</li>
+                            <li>Komplexní ochrana objektu</li>
+                        </ul>
+                        <a href="sluzby.html#hromosvody" class="service-link">Více informací</a>
+                    </div>
+                </div>
+                
+                <!-- Elektroinstalace RD -->
+                <div class="service-card fade-in-up" data-delay="300">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1565636225852-3b0e72abc160?w=600&h=200&fit=crop" alt="Elektroinstalace" loading="lazy">
+                        <div class="service-overlay">
+                            ⚡
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Elektroinstalace rodinných domů</h3>
+                        <p>Kompletní elektro pro novostavby a rekonstrukce rodinných domů</p>
+                        <ul class="service-features">
+                            <li>Projekty a realizace</li>
+                            <li>Revize v ceně</li>
+                            <li>Chytrá domácnost</li>
+                            <li>LED osvětlení</li>
+                            <li>Zabezpečovací systémy</li>
+                        </ul>
+                        <a href="sluzby.html#elektro" class="service-link">Více informací</a>
+                    </div>
+                </div>
+                
+                <!-- Dokončení nedokončených projektů -->
+                <div class="service-card fade-in-up emergency-service" data-delay="400">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1589990768172-61c1095bac40?w=600&h=200&fit=crop" alt="Záchrana projektu" loading="lazy">
+                        <div class="service-overlay">
+                            🚑
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Převzetí a dokončení FVE</h3>
+                        <p><strong>Zachráníme vaši investici!</strong> Převezmeme FVE po zkrachovalých firmách a dotáhneme do funkčního stavu</p>
+                        <ul class="service-features">
+                            <li>Záchrana nefunkčních FVE</li>
+                            <li>Dokončení nedodělané práce</li>
+                            <li>Oprava špatné instalace</li>
+                            <li>Vyřízení zbývajících formalit</li>
+                            <li>Získání potřebných dokladů</li>
+                        </ul>
+                        <a href="tel:+420602702417" class="service-link emergency">📞 Urgentní případ</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="services-cta fade-in-up">
+                <a href="sluzby.html" class="btn btn-primary">Zobrazit všechny služby</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROČ MY SEKCE ================= -->
+    <section id="proc-my" class="why-us">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Proč zvolit SOFI-Systems?</h2>
+            
+            <div class="why-grid">
+                <div class="why-card fade-in-up" data-delay="100">
+                    <div class="why-number" data-target="0">0 Kč</div>
+                    <h3>Žádné zálohy</h3>
+                    <p>Platíte až po dokončení. Žádné riziko pro vás.</p>
+                </div>
+                
+                <div class="why-card fade-in-up" data-delay="200">
+                    <div class="why-number" data-target="12">12+</div>
+                    <h3>Let zkušeností</h3>
+                    <p>Od roku 2012 realizujeme projekty po celé ČR.</p>
+                </div>
+                
+                <div class="why-card fade-in-up" data-delay="300">
+                    <div class="why-number" data-target="24">24h</div>
+                    <h3>Rychlá reakce</h3>
+                    <p>Na poptávku odpovíme do 24 hodin.</p>
+                </div>
+                
+                <div class="why-card fade-in-up" data-delay="400">
+                    <div class="why-number" data-target="100">100%</div>
+                    <h3>Osobní přístup</h3>
+                    <p>Majitel firmy osobně dohlíží na každý projekt.</p>
+                </div>
+            </div>
+            
+            <!-- Majitel zpráva -->
+            <div class="owner-message fade-in-up">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&h=150&fit=crop" alt="Ondřej - majitel" class="owner-photo" loading="lazy">
+                <div class="message-content">
+                    <h3>Osobní garance majitele</h3>
+                    <p>"Jmenuji se Ondřej a za každou naši realizaci stojím osobně. Děláme to tak, jak bychom to dělali u sebe doma - poctivě, kvalitně a bez zbytečných příplatků."</p>
+                    <p class="signature">Ondřej Sofi, majitel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= RYCHLÁ KALKULACE SEKCE ================= -->
+    <section id="rychla-kalkulace" class="quick-calc">
+        <div class="container">
+            <div class="calc-box fade-in-up">
+                <h2>Rychlá kalkulace FVE zdarma</h2>
+                <p>Odpovězte na 3 otázky a pošleme vám nezávaznou nabídku do 24 hodin</p>
+                
+                <form id="quickCalcForm" class="calc-form">
+                    <div class="form-group">
+                        <label>Typ nemovitosti:</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="type" value="rd" checked> Rodinný dům</label>
+                            <label><input type="radio" name="type" value="firma"> Firma</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Roční spotřeba elektřiny:</label>
+                        <select name="consumption">
+                            <option value="do-3000">do 3 000 kWh</option>
+                            <option value="3000-5000" selected>3 000 - 5 000 kWh</option>
+                            <option value="5000-8000">5 000 - 8 000 kWh</option>
+                            <option value="nad-8000">nad 8 000 kWh</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Kontakt pro zaslání nabídky:</label>
+                        <input type="tel" name="phone" placeholder="Váš telefon" required>
+                        <input type="email" name="email" placeholder="Váš e-mail" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Získat kalkulaci zdarma</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= REFERENCE SEKCE ================= -->
+    <section id="reference" class="references">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Realizované projekty</h2>
+            
+            <div class="ref-stats fade-in-up">
+                <div class="ref-stat">
+                    <span class="number" data-target="7000">0+</span>
+                    <span class="label">FVE systémů</span>
+                </div>
+                <div class="ref-stat">
+                    <span class="number" data-target="15000">0+</span>
+                    <span class="label">Elektroinstalací</span>
+                </div>
+                <div class="ref-stat">
+                    <span class="number" data-target="98">0%</span>
+                    <span class="label">Spokojených zákazníků</span>
+                </div>
+            </div>
+            
+            <!-- Reference carousel -->
+            <div class="references-carousel-container fade-in-up">
+                <div class="references-carousel" id="referencesCarousel">
+                    
+                    <!-- Reference 1 -->
+                    <div class="reference-card" data-ref-id="1">
+                        <div class="ref-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="FVE 8,5 kWp - Brno">
+                            <div class="ref-category">Fotovoltaika</div>
+                        </div>
+                        <div class="ref-content">
+                            <h3>FVE 8,5 kWp - Brno</h3>
+                            <p>Rodinný dům, 24 panelů, roční výroba 8 500 kWh</p>
+                            <div class="ref-details">
+                                <span class="ref-year">2024</span>
+                                <span class="ref-power">8,5 kWp</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Reference 2 -->
+                    <div class="reference-card" data-ref-id="2">
+                        <div class="ref-image">
+                            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400&h=300&fit=crop" alt="Hromosvod - Olomouc">
+                            <div class="ref-category hromosvod">Hromosvod</div>
+                        </div>
+                        <div class="ref-content">
+                            <h3>Hromosvod - Olomouc</h3>
+                            <p>Kompletní ochrana rodinného domu před bleskem</p>
+                            <div class="ref-details">
+                                <span class="ref-year">2024</span>
+                                <span class="ref-type">ČSN EN 62305</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Reference 3 -->
+                    <div class="reference-card" data-ref-id="3">
+                        <div class="ref-image">
+                            <img src="https://images.unsplash.com/photo-1565636225852-3b0e72abc160?w=400&h=300&fit=crop" alt="Elektroinstalace - Prostějov">
+                            <div class="ref-category elektro">Elektroinstalace</div>
+                        </div>
+                        <div class="ref-content">
+                            <h3>Elektroinstalace RD - Prostějov</h3>
+                            <p>Novostavba, kompletní elektro včetně chytré domácnosti</p>
+                            <div class="ref-details">
+                                <span class="ref-year">2023</span>
+                                <span class="ref-type">Smart Home</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Reference 4 -->
+                    <div class="reference-card" data-ref-id="4">
+                        <div class="ref-image">
+                            <img src="https://images.unsplash.com/photo-1589990768172-61c1095bac40?w=400&h=300&fit=crop" alt="Záchrana FVE - Blansko">
+                            <div class="ref-category servis">Záchranná akce</div>
+                        </div>
+                        <div class="ref-content">
+                            <h3>Převzetí FVE - Blansko</h3>
+                            <p>Záchrana nefunkční FVE po zkrachovalé firmě</p>
+                            <div class="ref-details">
+                                <span class="ref-year">2024</span>
+                                <span class="ref-type">Převzetí</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Reference 5 -->
+                    <div class="reference-card" data-ref-id="5">
+                        <div class="ref-image">
+                            <img src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=400&h=300&fit=crop" alt="FVE s baterií - Znojmo">
+                            <div class="ref-category">Fotovoltaika</div>
+                        </div>
+                        <div class="ref-content">
+                            <h3>FVE + baterie - Znojmo</h3>
+                            <p>Hybridní systém s úložištěm, soběstačnost 80%</p>
+                            <div class="ref-details">
+                                <span class="ref-year">2024</span>
+                                <span class="ref-power">6,5 kWp + 10 kWh</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Reference 6 -->
+                    <div class="reference-card" data-ref-id="6">
+                        <div class="ref-image">
+                            <img src="https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?w=400&h=300&fit=crop" alt="FVE na firmě - Hodonín">
+                            <div class="ref-category">Fotovoltaika</div>
+                        </div>
+                        <div class="ref-content">
+                            <h3>FVE na výrobní hale - Hodonín</h3>
+                            <p>Velká instalace pro průmyslový objekt</p>
+                            <div class="ref-details">
+                                <span class="ref-year">2023</span>
+                                <span class="ref-power">25 kWp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Navigační tlačítka -->
+                <button class="carousel-btn prev" id="refCarouselPrev">‹</button>
+                <button class="carousel-btn next" id="refCarouselNext">›</button>
+            </div>
+            
+            <!-- CTA pro více referencí -->
+            <div class="references-cta fade-in-up">
+                <a href="reference.html" class="btn btn-primary">Více referencí</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MODAL PRO DETAIL REFERENCE ================= -->
+    <div id="referenceModal" class="reference-modal">
+        <div class="modal-backdrop" onclick="closeReferenceModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeReferenceModal()">&times;</button>
+            <div id="modalReferenceContent">
+                <!-- Obsah se vygeneruje JavaScriptem -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= KONTAKT SEKCE ================= -->
+    <section id="kontakt" class="contact">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Kontaktujte nás</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info fade-in-left">
+                    <div class="contact-card">
+                        <h3>Rychlý kontakt</h3>
+                        <a href="tel:+420602702417" class="contact-phone">
+                            📞 602 702 417
+                        </a>
+                        <p>Po-Pá: 7:00 - 18:00</p>
+                        <p>info@sofi-systems.cz</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h3>Působnost</h3>
+                        <p><strong>Hlavní oblasti:</strong><br>
+                        Jihomoravský kraj<br>
+                        Olomoucký kraj</p>
+                        <p><em>FVE realizujeme i ve Zlínském kraji a na Vysočině</em></p>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper fade-in-right">
+                    <h3>Napište nám</h3>
+                    
+                    <!-- Form Message -->
+                    <div id="formMessage" class="form-message" style="display: none;"></div>
+                    
+                    <form id="contactForm" class="enhanced-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Jméno *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Příjmení *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <span class="error-message"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Telefon *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+420 XXX XXX XXX" required>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="source">Kde jste se o nás dozvěděli? *</label>
+                            <select id="source" name="source" required>
+                                <option value="">Vyberte možnost...</option>
+                                <option value="socialni-site">Sociální sítě</option>
+                                <option value="doporuceni">Doporučení</option>
+                                <option value="ai">AI (ChatGPT, Claude...)</option>
+                                <option value="google">Google</option>
+                                <option value="seznam">Seznam</option>
+                                <option value="jinde">Jinde</option>
+                            </select>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Vaše zpráva *</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Popište váš projekt nebo položte otázku..." required></textarea>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="gdpr" name="gdpr" required>
+                                <span class="checkmark"></span>
+                                Souhlasím se zpracováním osobních údajů podle GDPR *
+                            </label>
+                            <span class="error-message"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <span class="btn-text">Odeslat zprávu</span>
+                            <span class="btn-loading" style="display: none;">
+                                <span class="spinner"></span>
+                                Odesílám...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER SEKCE ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <h3>SOFI-Systems s.r.o.</h3>
+                    <p>Fotovoltaika a elektroinstalace s osobním přístupem</p>
+                    <p>📞 602 702 417 | 📧 info@sofi-systems.cz</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="index.html">Domů</a>
+                    <a href="sluzby.html">Služby</a>
+                    <a href="#kontakt">Kontakt</a>
+                </div>
+                
+                <div class="footer-info">
+                    <p>IČ: 12345678 | DIČ: CZ12345678</p>
+                    <p>© 2025 SOFI-Systems. Všechna práva vyhrazena.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="js/main.js"></script>
+</body>
+</html>
